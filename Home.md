@@ -1,1 +1,1 @@
-Welcome to the screepsmod-lockstep wiki!
+Welcome to the screepsmod-lockstep Wiki!
